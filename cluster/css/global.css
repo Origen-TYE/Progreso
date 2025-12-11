@@ -1,0 +1,26 @@
+
+/*reset basico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+/*tipografia */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(209, 202, 255);
+    color: black;
+    padding: 15px;
+}
+/* listas */
+
+ul {
+list-style: none;
+}
+ /* separadores */
+ 
+hr {
+margin: 15px 0;
+ } 
+
